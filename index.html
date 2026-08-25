@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Conheça o conteúdo exclusivo e acompanhe a criadora.">
+    <meta name="theme-color" content="#080808">
+
+    <title>EXCLUSIVE — Conteúdo Premium</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- =========================
+         AVISO 18+
+    ========================== -->
+
+    <div class="age-screen" id="ageScreen">
+
+        <div class="age-box">
+
+            <div class="age-symbol">18+</div>
+
+            <h1>Conteúdo para maiores</h1>
+
+            <p>
+                Este site apresenta conteúdo destinado exclusivamente
+                a maiores de 18 anos.
+            </p>
+
+            <div class="age-buttons">
+
+                <button class="btn-main" id="enterBtn">
+                    Tenho 18 anos ou mais
+                </button>
+
+                <button class="btn-secondary" id="exitBtn">
+                    Sair
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         FUNDO
+    ========================== -->
+
+    <div class="background">
+
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+        <div class="glow glow-3"></div>
+
+    </div>
+
+    <canvas id="particles"></canvas>
+
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            EX<span>CLUSIVE</span>
+        </div>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#conteudo">Conteúdo</a>
+            <a href="#pagamento">Acessar</a>
+        </nav>
+
+        <a href="#pagamento" class="nav-button">
+            ACESSAR
+        </a>
+
+    </header>
+
+
+    <main>
+
+        <!-- =========================
+             HERO
+        ========================== -->
+
+        <section class="hero section" id="inicio">
+
+            <div class="hero-content reveal">
+
+                <div class="small-label">
+                    ✦ EXCLUSIVE EXPERIENCE
+                </div>
+
+                <h1>
+                    Um lado dela
+                    <span>que você ainda não viu.</span>
+                </h1>
+
+                <p>
+                    Descubra um espaço exclusivo, criado para quem
+                    quer acompanhar cada detalhe mais de perto.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#conteudo" class="btn-main">
+                        DESCOBRIR MAIS
+                    </a>
+
+                    <a href="#sobre" class="btn-outline">
+                        CONHECER
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- =========================
+                 FOTO PRINCIPAL
+            ========================== -->
+
+            <div class="hero-photo reveal">
+
+                <img
+                    src="Imagens/muiegostosa.jpeg"
+                    alt="Foto da criadora"
+                    class="hero-image"
+                >
+
+            </div>
+
+
+            <div class="scroll-indicator">
+
+                <span>SCROLL</span>
+
+                <div></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             SOBRE
+        ========================== -->
+
+        <section class="about section" id="sobre">
+
+            <div class="about-image reveal">
+
+                <img
+                    src="Imagens/muiegostosa2.jpeg"
+                    alt="Foto da criadora 2"
+                    class="hero-image"
+                >
+
+                </div>
+
+            </div>
+
+
+            <div class="about-content reveal">
+
+                <div class="small-label">
+                    SOBRE ELA
+                </div>
+
+                <h2>
+                    Mais perto.
+                    <br>
+                    Mais exclusivo.
+                </h2>
+
+                <p>
+                    Um espaço criado para aproximar você da criadora
+                    e oferecer uma experiência diferente do conteúdo
+                    encontrado normalmente nas redes sociais.
+                </p>
+
+                <p>
+                    Aqui você encontra conteúdos exclusivos,
+                    novidades e uma experiência pensada especialmente
+                    para quem quer acompanhar tudo de perto.
+                </p>
+
+                <div class="stats">
+
+                    <div>
+                        <strong>01</strong>
+                        <span>
+                            Experiência<br>
+                            exclusiva
+                        </span>
+                    </div>
+
+                    <div>
+                        <strong>∞</strong>
+                        <span>
+                            Conteúdo<br>
+                            especial
+                        </span>
+                    </div>
+
+                    <div>
+                        <strong>18+</strong>
+                        <span>
+                            Acesso<br>
+                            restrito
+                        </span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CONTEÚDO
+        ========================== -->
+
+        <section class="content section" id="conteudo">
+
+            <div class="section-title reveal">
+
+                <div class="small-label">
+                    ✦ EXCLUSIVE CONTENT
+                </div>
+
+                <h2>
+                    Feito para quem
+                    <span>quer mais.</span>
+                </h2>
+
+                <p>
+                    Uma experiência exclusiva para assinantes.
+                </p>
+
+            </div>
+
+
+            <div class="cards">
+
+                <article class="card reveal">
+
+                    <div class="card-number">
+                        01
+                    </div>
+
+                    <div class="card-icon">
+                        ✦
+                    </div>
+
+                    <h3>
+                        Conteúdo exclusivo
+                    </h3>
+
+                    <p>
+                        Acompanhe conteúdos que não são publicados
+                        nas redes sociais.
+                    </p>
+
+                </article>
+
+
+                <article class="card reveal">
+
+                    <div class="card-number">
+                        02
+                    </div>
+
+                    <div class="card-icon">
+                        ♢
+                    </div>
+
+                    <h3>
+                        Acesso especial
+                    </h3>
+
+                    <p>
+                        Entre para uma experiência criada para
+                        os seguidores mais próximos.
+                    </p>
+
+                </article>
+
+
+                <article class="card reveal">
+
+                    <div class="card-number">
+                        03
+                    </div>
+
+                    <div class="card-icon">
+                        ∞
+                    </div>
+
+                    <h3>
+                        Novidades
+                    </h3>
+
+                    <p>
+                        Fique por dentro das novidades e novos
+                        conteúdos publicados.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             GALERIA
+        ========================== -->
+
+        <section class="gallery section">
+
+            <div class="section-title reveal">
+
+                <div class="small-label">
+                    GALLERY
+                </div>
+
+                <h2>
+                    Um pouco do
+                    <span>universo dela.</span>
+                </h2>
+
+            </div>
+
+
+            <div class="gallery-grid">
+
+                <div class="gallery-item large reveal">
+
+                    <img
+                    src="Imagens/muiegostosa5...jpeg"
+                    alt="Foto da criadora 3"
+                    class="hero-image"
+
+                    </div>
+
+                </div>
+
+
+                <div class="gallery-item reveal">
+
+                    <img
+                    src="Imagens/muiegostosa4.jpeg"
+                    alt="Foto da criadora 4"
+                    class="hero-image"
+
+                    </div>
+
+                </div>
+
+
+                <div class="gallery-item reveal">
+
+                    <img
+                    src="Imagens/muiegostosa3.jpeg"
+                    alt="Foto da criadora 5"
+                    class="hero-image"
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             PAGAMENTO
+        ========================== -->
+
+        <section class="payment section" id="pagamento">
+
+            <div class="payment-content reveal">
+
+                <div class="small-label">
+                    ✦ ACESSO EXCLUSIVO
+                </div>
+
+                <h2>
+                    Acesse o
+                    <span>conteúdo.</span>
+                </h2>
+
+                <p class="payment-description">
+                    Para liberar o acesso, faça o pagamento de
+                    <strong>R$ 20,00</strong> via Pix.
+                </p>
+
+
+                <div class="payment-box">
+
+                    <div class="payment-price">
+                        <span>VALOR DO ACESSO</span>
+                        <strong>R$ 20,00</strong>
+                    </div>
+
+
+                    <div class="pix-area">
+
+                        <span class="pix-label">
+                            CHAVE PIX
+                        </span>
+
+                        <div class="pix-key">
+                            11977638447
+                        </div>
+
+                        <button
+                            type="button"
+                            class="btn-main pix-button"
+                            id="copyPix"
+                        >
+                            COPIAR PIX
+                        </button>
+
+                        <small id="copyMessage">
+                            Clique para copiar a chave Pix.
+                        </small>
+
+                    </div>
+
+
+                    <div class="payment-instructions">
+
+                        <h3>
+                            Como liberar o acesso
+                        </h3>
+
+                        <div class="instruction">
+
+                            <span>01</span>
+
+                            <p>
+                                Faça o Pix no valor de
+                                <strong>R$ 20,00</strong>.
+                            </p>
+
+                        </div>
+
+
+                        <div class="instruction">
+
+                            <span>02</span>
+
+                            <p>
+                                Tire um print ou salve o
+                                comprovante do pagamento.
+                            </p>
+
+                        </div>
+
+
+                        <div class="instruction">
+
+                            <span>03</span>
+
+                            <p>
+                                Envie o comprovante pelo Instagram
+                                <strong>@pvdd_aloira22</strong>.
+                            </p>
+
+                        </div>
+
+
+                        <a
+                            href="https://www.instagram.com/pvdd_aloira22/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="btn-outline instagram-button"
+                        >
+                            ENVIAR COMPROVANTE NO INSTAGRAM
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <small class="payment-warning">
+                    O acesso é liberado após a confirmação do pagamento.
+                </small>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CTA FINAL
+        ========================== -->
+
+        <section class="final section" id="final">
+
+            <div class="final-content reveal">
+
+                <div class="small-label">
+                    ✦ READY?
+                </div>
+
+                <h2>
+                    Quer descobrir
+                    <span>mais?</span>
+                </h2>
+
+                <p>
+                    Faça o pagamento e envie o comprovante para
+                    solicitar o acesso ao conteúdo exclusivo.
+                </p>
+
+                <a
+                    href="#pagamento"
+                    class="btn-main big-button"
+                >
+                    ACESSAR CONTEÚDO EXCLUSIVO
+                </a>
+
+                <small>
+                    Acesso destinado exclusivamente a maiores de 18 anos.
+                </small>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <div class="logo">
+            EX<span>CLUSIVE</span>
+        </div>
+
+        <p>
+            © 2026 — Todos os direitos reservados.
+        </p>
+
+        <span>
+            +18 • Conteúdo exclusivo
+        </span>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
